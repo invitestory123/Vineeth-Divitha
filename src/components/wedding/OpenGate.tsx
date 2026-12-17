@@ -123,12 +123,14 @@ function Opener({ opened, onOpen }: { opened: boolean; onOpen: () => void }) {
         </div>
 
         <motion.h2
-          initial={{ opacity: 0, y: 16, letterSpacing: "0.5em" }}
-          animate={{ opacity: 1, y: 0, letterSpacing: "0.22em" }}
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.5, delay: 0.6, ease: EASE }}
-          className="mt-9 text-lg font-light text-parchment uppercase sm:text-xl"
+          className="mt-9 whitespace-nowrap font-script text-3xl font-normal text-parchment sm:text-4xl"
         >
-          {couple.groomShort} &amp; {couple.brideShort}
+          {couple.groomShort}{" "}
+          <span className="mx-1 font-display text-lg italic text-gold sm:text-xl">weds</span>{" "}
+          {couple.brideShort}
         </motion.h2>
 
         <motion.p

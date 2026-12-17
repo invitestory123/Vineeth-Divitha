@@ -24,8 +24,10 @@ export function SiteFooter() {
       />
 
       <Reveal className="px-6">
-        <p className="font-display text-3xl tracking-[0.16em] text-pine uppercase">
-          {couple.groomShort} <span className="text-gold">&</span> {couple.brideShort}
+        <p className="whitespace-nowrap font-script text-[2.2rem] text-pine sm:text-5xl">
+          {couple.groomShort}{" "}
+          <span className="mx-1 font-display text-xl italic text-gold sm:text-2xl">weds</span>{" "}
+          {couple.brideShort}
         </p>
         <div className="mx-auto mt-5 w-24 gold-rule" />
         <p className="mt-6 text-sm text-ink/80">{footer.families}</p>

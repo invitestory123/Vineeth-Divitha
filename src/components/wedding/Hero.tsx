@@ -40,7 +40,7 @@ export function Hero() {
         style={{ y: textY }}
         className="relative z-20 mt-auto w-full px-5 pt-16 pb-6 text-center"
       >
-        <div className="mx-auto max-w-xl rounded-t-[3.5rem] border border-gold/35 bg-parchment/88 px-6 pt-8 pb-7 shadow-[0_24px_60px_-30px_var(--color-ink)] backdrop-blur-[4px]">
+        <div className="mx-auto max-w-xl rounded-t-[3.5rem] border border-gold/35 bg-parchment/88 px-4 pt-8 pb-7 shadow-[0_24px_60px_-30px_var(--color-ink)] backdrop-blur-[4px] sm:px-6">
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={opened ? { opacity: 1, y: 0 } : false}
@@ -51,13 +51,13 @@ export function Hero() {
           </motion.p>
 
           <motion.h1
-            initial={{ opacity: 0, y: 24, letterSpacing: "0.4em" }}
-            animate={opened ? { opacity: 1, y: 0, letterSpacing: "0.14em" } : false}
+            initial={{ opacity: 0, y: 24 }}
+            animate={opened ? { opacity: 1, y: 0 } : false}
             transition={{ duration: 1.4, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="mx-auto mt-4 max-w-lg text-4xl leading-tight font-light text-pine uppercase sm:text-5xl"
+            className="mx-auto mt-4 whitespace-nowrap font-script text-[2.2rem] leading-tight font-normal text-pine sm:text-5xl"
           >
             {couple.groomShort}
-            <span className="mx-3 inline-block font-display text-2xl lowercase italic text-pine/80">
+            <span className="mx-2 inline-block font-display text-lg lowercase italic text-gold sm:mx-3 sm:text-2xl">
               weds
             </span>
             {couple.brideShort}
@@ -83,7 +83,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={opened ? { opacity: 1 } : false}
             transition={{ duration: 1, delay: 1.15 }}
-            className="mt-3 font-display text-3xl font-semibold tracking-[0.18em] text-pine"
+            className="mt-3 whitespace-nowrap font-display text-[1.45rem] font-semibold tracking-[0.12em] text-pine sm:text-3xl sm:tracking-[0.18em]"
           >
             {event.heroDateLabel}
           </motion.p>
