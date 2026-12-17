@@ -22,12 +22,8 @@ export function Details() {
             <div className="relative flex w-full flex-col rounded-t-[9rem] border border-gold/50 bg-parchment px-7 pt-16 pb-10 text-center shadow-[0_30px_60px_-45px_var(--color-ink)] paper-grain">
               <div className="pointer-events-none absolute inset-x-3 top-3 bottom-3 rounded-t-[8.4rem] border border-gold/30" />
 
-              <div className="mx-auto inline-flex items-center justify-center rounded-full border border-gold/55 bg-gradient-to-r from-gold-soft/25 via-parchment to-gold-soft/25 px-5 py-1.5 shadow-[0_6px_18px_-12px_var(--color-ink)]">
-                <p className="text-[0.65rem] font-semibold tracking-[0.38em] champagne-gold-text uppercase">
-                  {ev.label}
-                </p>
-              </div>
-              <p className="mt-4 font-display text-4xl font-semibold tracking-[0.12em] champagne-gold-text">
+              <p className="text-[0.62rem] tracking-[0.4em] text-ink/60 uppercase">{ev.label}</p>
+              <p className="mt-4 font-display text-4xl tracking-[0.12em] text-gold">
                 {ev.dateLabel}
               </p>
               <div className="mx-auto mt-5 w-28 gold-rule" />

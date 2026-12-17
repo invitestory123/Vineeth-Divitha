@@ -137,7 +137,7 @@ function Opener({ opened, onOpen }: { opened: boolean; onOpen: () => void }) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.9 }}
-          className="mt-3 whitespace-nowrap font-display text-base tracking-[0.24em] text-gold-soft sm:tracking-[0.3em]"
+          className="mt-3 font-display text-base tracking-[0.3em] text-gold"
         >
           {event.heroDateLabel}
         </motion.p>
