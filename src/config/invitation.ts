@@ -175,6 +175,10 @@ export const invitation = {
     families: "# 2&3, Vineeth Nilaya, 2nd Cross, 2nd Main, Arekere, Bengaluru - 560 076",
     contacts: [{ name: "Call Family · 91086 00111", phone: "+919108600111" }],
   },
+  music: {
+    youtubeId: "_BduB3uQciw",
+    title: "Kudmayi",
+  },
   meta: {
     title: "Vineeth & Divitha — Wedding Invitation",
     description:

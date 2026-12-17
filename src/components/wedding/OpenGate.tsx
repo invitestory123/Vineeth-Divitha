@@ -24,12 +24,15 @@ export function OpenGate({ children }: { children: ReactNode }) {
     return () => clearTimeout(t);
   }, [opened]);
 
+  const handleOpen = () => {
+    window.dispatchEvent(new CustomEvent("invitation:open"));
+    setOpened(true);
+  };
+
   return (
     <OpenedContext.Provider value={opened}>
       {children}
-      <AnimatePresence>
-        {!gone && <Opener opened={opened} onOpen={() => setOpened(true)} />}
-      </AnimatePresence>
+      <AnimatePresence>{!gone && <Opener opened={opened} onOpen={handleOpen} />}</AnimatePresence>
     </OpenedContext.Provider>
   );
 }

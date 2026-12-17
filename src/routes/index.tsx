@@ -11,6 +11,7 @@ import { SiteFooter } from "@/components/wedding/SiteFooter";
 import { Petals } from "@/components/wedding/Petals";
 import { ScrollProgress } from "@/components/wedding/ScrollProgress";
 import { OpenGate } from "@/components/wedding/OpenGate";
+import { MusicPlayer } from "@/components/wedding/MusicPlayer";
 import { invitation } from "@/config/invitation";
 
 const { couple, event, venue, events, meta } = invitation;
@@ -78,6 +79,7 @@ function InvitationPage() {
         <Gallery />
         <Blessing />
         <SiteFooter />
+        <MusicPlayer />
         <Toaster position="top-center" />
       </main>
     </OpenGate>
