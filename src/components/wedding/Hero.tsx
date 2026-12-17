@@ -57,7 +57,7 @@ export function Hero() {
             className="mx-auto mt-4 whitespace-nowrap font-script text-[2.2rem] leading-tight font-normal text-pine sm:text-5xl"
           >
             {couple.groomShort}
-            <span className="mx-2 inline-block font-display text-lg lowercase italic text-gold sm:mx-3 sm:text-2xl">
+            <span className="mx-2 inline-block font-display text-lg lowercase italic champagne-gold-text sm:mx-3 sm:text-2xl">
               weds
             </span>
             {couple.brideShort}
@@ -83,7 +83,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={opened ? { opacity: 1 } : false}
             transition={{ duration: 1, delay: 1.15 }}
-            className="mt-3 whitespace-nowrap font-display text-[1.45rem] font-semibold tracking-[0.12em] text-pine sm:text-3xl sm:tracking-[0.18em]"
+            className="mt-3 whitespace-nowrap font-display text-[1.45rem] font-semibold tracking-[0.12em] champagne-gold-text sm:text-3xl sm:tracking-[0.18em]"
           >
             {event.heroDateLabel}
           </motion.p>
